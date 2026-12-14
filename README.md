@@ -28,7 +28,7 @@ The example is synthetic. Scores and modeled win shares are conditional on your 
 
 The deterministic Parallel Futures simulator is extracted from the MIT-licensed Idebank work by Njål Gaute Solland, with a standalone evaluation interface. This release contains no internal idea registry, research pipeline, credentials, or private project history.
 
-A REHT Research Group open-source experiment. MIT license.
+A REHT Research Group open-source experiment. [RSAL 1.0](LICENSE), source-available.
 
 ## Research features on main
 
@@ -149,3 +149,6 @@ The [synthetic discovery benchmark](benchmarks/mechanism-discovery-v1.json)
 tests masked linear, threshold and gated responses against exact-null,
 noise, constant-bias and distribution-shift controls. It independently
 executes every accepted rule in the simulator to verify compilation.
+
+## Licensing (prospective)
+[RSAL 1.0](LICENSE): up to two commercial human users free; from the third a commercial license is required. AI agents do not count. Prior MIT grants remain valid. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
